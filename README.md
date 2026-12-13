@@ -147,7 +147,8 @@ Returns Result
         ↓
 JSON Response → React Component → Display to User
 ```
-
+### Architecture
+[![Architecture diagram of khairul-bashar-sudo/vehicle-rental-system](https://gitdiagram.com/khairul-bashar-sudo/vehicle-rental-system/diagram.png)](https://gitdiagram.com/khairul-bashar-sudo/vehicle-rental-system?utm_source=readme&utm_medium=picture)
 ## Database Schema
 
 The system uses 5 main tables:
